@@ -1,25 +1,34 @@
-import logo from './logo.svg';
+import React, { useState } from "react";
+import Quiz from "./components/Quiz";
+import Introduction from "./components/Introduction";
+import CategorySelection from "./components/CategorySelection";
 import './App.css';
 
-function App() {
+const App = () => {
+  const [page, setPage] = useState("introduction");
+  const [selectedCategory, setSelectedCategory] = useState(null);
+
+  const handleStart = () => {
+    setPage("category");
+  };
+
+  const handleSelectCategory = (category) => {
+    setSelectedCategory(category);
+    setPage("quiz");
+  };
+
+  const handleExit = () => {
+    setPage("introduction");
+    setSelectedCategory(null);
+  };
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app-container">
+      {page === "introduction" && <Introduction onStart={handleStart} />}
+      {page === "category" && <CategorySelection onSelectCategory={handleSelectCategory} onExit={handleExit} />}
+      {page === "quiz" && <Quiz category={selectedCategory} onExit={handleExit} />}
     </div>
   );
-}
+};
 
 export default App;

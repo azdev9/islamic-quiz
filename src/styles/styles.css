@@ -1,0 +1,249 @@
+/* General styling */
+body {
+  margin: 0;
+  font-family: 'Noto Sans Arabic', Arial, sans-serif;
+  background-image: url('/src/images/Islamic\ Background\ Images\,\ HD\ Pictures\ and\ Wallpaper\ For\ Free\ Download\ _\ Pngtree.jpeg');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  direction: rtl; /* Right-to-left for Arabic */
+  text-align: right;
+}
+
+/* Quiz container styling */
+.quiz-container {
+  
+  width: 600px; /* Responsive width */
+  margin: auto;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+  background-color: rgba(255, 255, 255, 0.9); /* Semi-transparent white */
+  height: 400px; /* Fixed height to prevent resizing */
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  overflow-y: auto; /* Scroll if content overflows */
+}
+/* Result container styling */
+.result-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100%; /* Fill the quiz-container height */
+  gap: 1px; /* Space between text and button */
+}
+/* Category selection container styling */
+.category-selection-container {
+  width: 700px;
+  height: 300px;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+/* Exit button container styling */
+.exit-button-container {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  z-index: 1000; /* Ensure it’s above other elements */
+}
+
+/* Exit button styling */
+.exit-button {
+  padding: 8px 16px;
+  background-color: #dc3545;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for exit button */
+.exit-button:hover {
+  background-color: #c82333;
+}
+/* Category grid styling (flexbox) */
+.category-grid {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 20px;
+}
+
+/* Category square styling */
+.category-square {
+  width: 150px;
+  height: 150px;
+  background-color: hwb(211 0% 56%);
+  color: white;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: background-color 0.3s ease;
+}
+
+.category-square:hover {
+  background-color: #0056b3;
+}
+
+
+
+/* Heading (h2) styling */
+h2 {
+  margin-bottom: 20px;
+  font-size: 1.5rem;
+  font-weight: 600;
+}
+
+/* Styling for buttons */
+.option-button {
+  display: block;
+  width: 100%;
+  margin: 10px 0;
+  padding: 10px;
+  background-color: hwb(211 0% 56%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: background-color 0.3s ease;
+}
+
+/* Hover effect for option buttons */
+.option-button:hover {
+  background-color: #0056b3;
+}
+
+/* Correct answer style (Green) */
+.correct {
+  background-color: #28a745 !important;
+  color: white;
+}
+
+/* Incorrect answer style (Red) */
+.incorrect {
+  background-color: #dc3545 !important;
+  color: white;
+}
+
+/* Explanation styling */
+.explanation {
+  margin-top: 20px;
+  padding: 10px;
+  background-color: #f0f0f0;
+  border-radius: 5px;
+  font-size: 0.9rem;
+  font-style: italic;
+  min-height: 60px; /* Reserve space for explanation */
+}
+
+/* Restart button styling */
+.restart-button {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: #28a745;
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 1.1rem;
+}
+
+.restart-button:hover {
+  background-color: #218838;
+}
+
+/* Introduction container styling */
+.introduction-container {
+  max-width: 600px;
+  width: 90%;
+  text-align: center;
+  padding: 20px;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.9);
+  box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+/* Category select dropdown styling */
+.category-select {
+  padding: 10px;
+  margin: 20px 0;
+  font-size: 1rem;
+  border-radius: 5px;
+  background-color: #f0f0f0;
+  border: 1px solid #ccc;
+  width: 200px;
+  cursor: pointer;
+}
+
+/* Start button styling */
+.start-button {
+  padding: 10px 20px;
+  font-size: 1.2rem;
+  background-color: hwb(211 0% 56%);
+  color: white;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.start-button:hover {
+  background-color: #0056b3;
+}
+
+/* Center the title (h1) */
+h1 {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 10vh;
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Responsive layout for smaller screens */
+@media (max-width: 768px) {
+  .quiz-container, .introduction-container {
+    padding: 15px;
+    height: 450px; /* Slightly smaller height for mobile */
+  }
+
+  .option-button {
+    font-size: 0.9rem;
+  }
+
+  .restart-button, .start-button {
+    font-size: 1rem;
+  }
+
+  .category-select {
+    width: 100%; /* Full width on mobile */
+  }
+
+  .explanation {
+    font-size: 0.85rem;
+  }
+}
